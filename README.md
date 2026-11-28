@@ -2,9 +2,9 @@
 
 > **English:** Pre-stable tools for the Pokémon Unbound DE translation: a format/buffer validator for game texts and a stable-window tracker. Python standard library only, deterministic, no network access.
 >
-> **Status (2026-11-29):** The pre-stable phase is over. Stable v1.0.0 was released on 2026-11-25; the 14-day rule was dropped on 2026-11-23. The tools stay here for reference.
+> **Status (2026-11-28):** The pre-stable phase is over. Stable v1.0.0 was released on 2026-11-25; the 14-day rule was dropped on 2026-11-23. The tools stay here for reference.
 
-> **Stand 29.11.2026:** Die Pre-Stable-Phase ist abgeschlossen. Stable v1.0.0 ist am 25.11.2026 erschienen; die 14-Tage-Regel gilt seit dem 23.11.2026 nicht mehr. Fehler meldet man heute im Discord-Forum `#stable-bugs` (Stable) oder `#port-bugs` (Port). Die Tools bleiben als Referenz hier.
+> **Stand 28.11.2026:** Die Pre-Stable-Phase ist abgeschlossen. Stable v1.0.0 ist am 25.11.2026 erschienen; die 14-Tage-Regel gilt seit dem 23.11.2026 nicht mehr. Fehler meldet man heute im Discord-Forum `#stable-bugs` (Stable) oder `#port-bugs` (Port). Die Tools bleiben als Referenz hier.
 
 Tools fuer den Stable-Uebergang der Pokémon-Unbound-DE-Übersetzung
 (Pre-Stable → Stable). Zwei unabhängige Python-Tools, **nur

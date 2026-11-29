@@ -1,6 +1,10 @@
 # pre-stable-checks
 
 > **English:** Pre-stable tools for the Pokémon Unbound DE translation: a format/buffer validator for game texts and a stable-window tracker. Python standard library only, deterministic, no network access.
+>
+> **Status (2026-11-28):** The pre-stable phase is over. Stable v1.0.0 was released on 2026-11-25; the 14-day rule was dropped on 2026-11-23. The tools stay here for reference.
+
+> **Stand 28.11.2026:** Die Pre-Stable-Phase ist abgeschlossen. Stable v1.0.0 ist am 25.11.2026 erschienen; die 14-Tage-Regel gilt seit dem 23.11.2026 nicht mehr. Fehler meldet man heute im Discord-Forum `#stable-bugs` (Stable) oder `#port-bugs` (Port). Die Tools bleiben als Referenz hier.
 
 Tools fuer den Stable-Uebergang der Pokémon-Unbound-DE-Übersetzung
 (Pre-Stable → Stable). Zwei unabhängige Python-Tools, **nur
@@ -113,9 +117,11 @@ explizites Formatgültigkeits-Urteil innerhalb dieser Abgrenzung.
 
 ## Stable-Fenster-Tracker
 
-**Stable v1.0.0 gilt, wenn 14 Tage lang kein Pflichtfehler gemeldet
+*Historisch: Die Regel galt bis zum 23.11.2026, Stable v1.0.0 ist am 25.11.2026 erschienen.*
+
+**Bis zum 23.11.2026 galt: Stable v1.0.0, wenn 14 Tage lang kein Pflichtfehler gemeldet
 wurde.** Der Tracker hält das Fenster in einer manuell gepflegten
-CSV (ein Eintrag pro Pflichtfehler-Meldung aus `#beta-bugs`) und
+CSV (ein Eintrag pro Pflichtfehler-Meldung aus `#beta-bugs`, dem damaligen Kanal) und
 rechnet Fenster-Ende und Status aus — ohne Discord-API.
 
 Pflichtfehler (die einzigen Stable-Blocker):
